@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="fast-laredo-clean-entertainment" generator-info-url="https://fastusa.live">
+
+<!-- News -->
+<channel id="ABCNewsLive.us"><display-name>ABC News Live</display-name></channel>
+<channel id="CBSNews.us"><display-name>CBS News 24/7</display-name></channel>
+<channel id="NBCNewsNow.us"><display-name>NBC News Now</display-name></channel>
+<channel id="BloombergTV.us"><display-name>Bloomberg TV</display-name></channel>
+<channel id="CNBCWorld.us"><display-name>CNBC World</display-name></channel>
+<channel id="Cheddar.us"><display-name>Cheddar News</display-name></channel>
+<channel id="WeatherNation.us"><display-name>WeatherNation</display-name></channel>
+<channel id="AccuWeather.us"><display-name>AccuWeather Now</display-name></channel>
+<channel id="ReutersNow.us"><display-name>Reuters Now</display-name></channel>
+
+<!-- Sports -->
+<channel id="Pac12Insider.us"><display-name>Pac‑12 Insider</display-name></channel>
+<channel id="SportsGrid.us"><display-name>SportsGrid</display-name></channel>
+<channel id="FightNetwork.us"><display-name>Fight Network</display-name></channel>
+<channel id="ImpactWrestling.us"><display-name>Impact Wrestling</display-name></channel>
+<channel id="PlayersTV.us"><display-name>PlayersTV</display-name></channel>
+<channel id="WPT.us"><display-name>World Poker Tour</display-name></channel>
+<channel id="CarShowTV.us"><display-name>Car Show TV</display-name></channel>
+<channel id="Motorvision.us"><display-name>Motorvision</display-name></channel>
+<channel id="PowerNation.us"><display-name>PowerNation</display-name></channel>
+<channel id="RealMadridTV.us"><display-name>Real Madrid TV</display-name></channel>
+
+<!-- Movies -->
+<channel id="FilmRiseMovies.us"><display-name>FilmRise Movies</display-name></channel>
+<channel id="MovieSphere.us"><display-name>MovieSphere</display-name></channel>
+<channel id="GravitasMovies.us"><display-name>Gravitas Movies</display-name></channel>
+<channel id="ShoutFactory.us"><display-name>Shout! Factory TV</display-name></channel>
+<channel id="Popcornflix.us"><display-name>Popcornflix</display-name></channel>
+<channel id="DarkMatterTV.us"><display-name>Dark Matter TV</display-name></channel>
+<channel id="ClassicCinema.us"><display-name>Classic Cinema</display-name></channel>
+
+<!-- Entertainment -->
+<channel id="Buzzr.us"><display-name>Buzzr</display-name></channel>
+<channel id="FailArmy.us"><display-name>FailArmy</display-name></channel>
+<channel id="PetCollective.us"><display-name>The Pet Collective</display-name></channel>
+<channel id="Tastemade.us"><display-name>Tastemade</display-name></channel>
+<channel id="ComedyDynamics.us"><display-name>Comedy Dynamics</display-name></channel>
+<channel id="ThisOldHouse.us"><display-name>This Old House</display-name></channel>
+<channel id="VICE.us"><display-name>VICE TV FAST</display-name></channel>
+<channel id="BobRoss.us"><display-name>The Bob Ross Channel</display-name></channel>
+<channel id="PeopleAreAwesome.us"><display-name>People Are Awesome</display-name></channel>
+<channel id="HomeMadeNation.us"><display-name>Home.Made.Nation</display-name></channel>
+<channel id="DesignNetwork.us"><display-name>The Design Network</display-name></channel>
+<channel id="OutdoorAmerica.us"><display-name>Outdoor America</display-name></channel>
+<channel id="GameShowCentral.us"><display-name>Game Show Central</display-name></channel>
+<channel id="FamilyFeud.us"><display-name>Family Feud Classics</display-name></channel>
+<channel id="Revn.us"><display-name>Rev’n</display-name></channel>
+
+<!-- Documentary / Education -->
+<channel id="NASA.us"><display-name>NASA TV Public</display-name></channel>
+<channel id="Smithsonian.us"><display-name>Smithsonian Channel Selects</display-name></channel>
+<channel id="DocumentaryPlus.us"><display-name>Documentary+</display-name></channel>
+<channel id="MagellanTV.us"><display-name>MagellanTV Now</display-name></channel>
+<channel id="ScienceChannel.us"><display-name>Science Channel FAST</display-name></channel>
+
+<!-- Kids -->
+<channel id="PBSKids.us"><display-name>PBS Kids</display-name></channel>
+<channel id="ToonGoggles.us"><display-name>Toon Goggles</display-name></channel>
+<channel id="FilmRiseKids.us"><display-name>FilmRise Kids</display-name></channel>
+<channel id="HappyKids.us"><display-name>HappyKids</display-name></channel>
+<channel id="LEGO.us"><display-name>LEGO Channel</display-name></channel>
+<channel id="PAWPatrol.us"><display-name>PAW Patrol FAST</display-name></channel>
+
+</tv>
